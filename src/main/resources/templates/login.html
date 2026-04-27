@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Login</title></head>
+<body>
+  <h2>Library Login</h2>
+  <form method="post" action="/login">
+    <p>Username: <input type="text" name="username" /></p>
+    <p>Password: <input type="password" name="password" /></p>
+    <button type="submit">Login</button>
+  </form>
+  <p th:if="${param.error}" style="color:red">Invalid credentials.</p>
+</body>
+</html>
